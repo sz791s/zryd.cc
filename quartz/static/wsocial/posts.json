@@ -2,14 +2,79 @@
   "schemaVersion": 1,
   "actor": "did:plc:jaizqvad23fmiexrhvhrc4fh",
   "handle": "simonzryd.wsocial.eu",
-  "updatedAt": "2026-11-02T18:47:05.373Z",
+  "updatedAt": "2026-11-30T21:15:50.994Z",
   "posts": [
+    {
+      "uri": "at://did:plc:jaizqvad23fmiexrhvhrc4fh/app.bsky.feed.post/3n3k3aaqeqx2x",
+      "cid": "bafyreihrajan3aut4dmjd5q725lkmgu7a3qkyu4sqp6g2ilrb5m7pcifq4",
+      "author": {
+        "did": "did:plc:jaizqvad23fmiexrhvhrc4fh",
+        "handle": "handle.invalid"
+      },
+      "record": {
+        "$type": "app.bsky.feed.post",
+        "createdAt": "2026-11-30T15:45:24.966Z",
+        "embed": {
+          "$type": "app.bsky.embed.images",
+          "images": [
+            {
+              "alt": "A white rectangular frame holds a photo of a tree with brown leaves against a blue sky. The background is blurred with orange and white tones.",
+              "aspectRatio": {
+                "height": 2090,
+                "width": 1176
+              },
+              "image": {
+                "$type": "blob",
+                "ref": {
+                  "$link": "bafkreih4fp36wdjs2apbk54rdgeu4ipn23j4pn4rtaufwi5vdclrcj6hau"
+                },
+                "mimeType": "image/jpeg",
+                "size": 433806
+              }
+            }
+          ]
+        },
+        "facets": [
+          {
+            "features": [
+              {
+                "$type": "app.bsky.richtext.facet#tag",
+                "tag": "fujifilm"
+              }
+            ],
+            "index": {
+              "byteEnd": 149,
+              "byteStart": 140
+            }
+          }
+        ],
+        "langs": [
+          "en"
+        ],
+        "text": "Couldn' resist any longer and bought the Instax Pla 2. Weirdly enough I have no regrets. It's pure fun and the reason I enjoy shooting with #fujifilm "
+      },
+      "originalUrl": "https://wsocial.eu/profile/did%3Aplc%3Ajaizqvad23fmiexrhvhrc4fh/post/3n3k3aaqeqx2x",
+      "embed": {
+        "$type": "app.bsky.embed.images#view",
+        "images": [
+          {
+            "thumb": "media/0de70b762d269235bbee2236a70dc2022b5170e34f8428cab8d8ac843807d174.webp",
+            "fullsize": "media/9398f88a9a1d1716ef15acc13202f72fe8ebc64cd26a3a4672c0117d333aae5b.webp",
+            "alt": "A white rectangular frame holds a photo of a tree with brown leaves against a blue sky. The background is blurred with orange and white tones.",
+            "aspectRatio": {
+              "height": 2090,
+              "width": 1176
+            }
+          }
+        ]
+      }
+    },
     {
       "uri": "at://did:plc:jaizqvad23fmiexrhvhrc4fh/app.bsky.feed.post/3mzde7bugcf2v",
       "cid": "bafyreiabrswlcdd5alektikzo4jinnidqcpibv4zi4as5xppxdr6jp7v54",
       "author": {
         "did": "did:plc:jaizqvad23fmiexrhvhrc4fh",
-        "handle": "simonzryd.wsocial.eu"
+        "handle": "handle.invalid"
       },
       "record": {
         "$type": "app.bsky.feed.post",
@@ -27,7 +92,7 @@
       "cid": "bafyreigmsqumpglysjsfyv4fj3vwp2mihbtvxitf46alp3d44e34upa33a",
       "author": {
         "did": "did:plc:jaizqvad23fmiexrhvhrc4fh",
-        "handle": "simonzryd.wsocial.eu"
+        "handle": "handle.invalid"
       },
       "record": {
         "$type": "app.bsky.feed.post",
@@ -45,7 +110,7 @@
       "cid": "bafyreibdrvxhrubumwdq3hjatmligxfd2i2khy4haryvygossrfby4wmpi",
       "author": {
         "did": "did:plc:jaizqvad23fmiexrhvhrc4fh",
-        "handle": "simonzryd.wsocial.eu"
+        "handle": "handle.invalid"
       },
       "record": {
         "$type": "app.bsky.feed.post",
@@ -110,7 +175,7 @@
       "cid": "bafyreiase4ak3m5sjwvevomrrckdgkgrjucborl3hvrdrtwkigb57tgl2a",
       "author": {
         "did": "did:plc:jaizqvad23fmiexrhvhrc4fh",
-        "handle": "simonzryd.wsocial.eu"
+        "handle": "handle.invalid"
       },
       "record": {
         "$type": "app.bsky.feed.post",
@@ -141,7 +206,7 @@
       "cid": "bafyreiav2md3ijcklyguggq25ds4pvpxhtt4vgkzpahowylrsaa3wgewla",
       "author": {
         "did": "did:plc:jaizqvad23fmiexrhvhrc4fh",
-        "handle": "simonzryd.wsocial.eu"
+        "handle": "handle.invalid"
       },
       "record": {
         "$type": "app.bsky.feed.post",
@@ -184,7 +249,7 @@
       "cid": "bafyreiggotxa5alczb4uhmfyyn3czzzkho4uwojlw53n3km4asqq4estaq",
       "author": {
         "did": "did:plc:jaizqvad23fmiexrhvhrc4fh",
-        "handle": "simonzryd.wsocial.eu"
+        "handle": "handle.invalid"
       },
       "record": {
         "$type": "app.bsky.feed.post",
@@ -228,7 +293,7 @@
       "cid": "bafyreiad3rgopx6fdjvtsenxhsfqqkz2ctmjopvwowkvwmkyh2vw3i4ek4",
       "author": {
         "did": "did:plc:jaizqvad23fmiexrhvhrc4fh",
-        "handle": "simonzryd.wsocial.eu"
+        "handle": "handle.invalid"
       },
       "record": {
         "$type": "app.bsky.feed.post",
@@ -305,7 +370,7 @@
       "cid": "bafyreif6xz3tewhav5ln25clbrsge62dz2olrqf3rahbaofhhpamhvzdhu",
       "author": {
         "did": "did:plc:jaizqvad23fmiexrhvhrc4fh",
-        "handle": "simonzryd.wsocial.eu"
+        "handle": "handle.invalid"
       },
       "record": {
         "$type": "app.bsky.feed.post",
@@ -429,7 +494,7 @@
       "cid": "bafyreibpzbjug3ah5wfm35ox3dmstzwmkorowatpis6evt4ya3lfgseiim",
       "author": {
         "did": "did:plc:jaizqvad23fmiexrhvhrc4fh",
-        "handle": "simonzryd.wsocial.eu"
+        "handle": "handle.invalid"
       },
       "record": {
         "$type": "app.bsky.feed.post",
@@ -460,7 +525,7 @@
       "cid": "bafyreifmlstcepr7cowhd5kda7heg7zikfa5snd5j3b6wwcfzdwumfto4m",
       "author": {
         "did": "did:plc:jaizqvad23fmiexrhvhrc4fh",
-        "handle": "simonzryd.wsocial.eu"
+        "handle": "handle.invalid"
       },
       "record": {
         "$type": "app.bsky.feed.post",
@@ -512,7 +577,7 @@
       "cid": "bafyreigggc7s4nyo63wwxktbw5ak3oimenowvkd2vgssjj42shrb6mrff4",
       "author": {
         "did": "did:plc:jaizqvad23fmiexrhvhrc4fh",
-        "handle": "simonzryd.wsocial.eu"
+        "handle": "handle.invalid"
       },
       "record": {
         "$type": "app.bsky.feed.post",
@@ -530,7 +595,7 @@
       "cid": "bafyreie3bqndu6iarqefzzcayuhrp7lbe3voxyl5qdr3ngmd577i2tsmim",
       "author": {
         "did": "did:plc:jaizqvad23fmiexrhvhrc4fh",
-        "handle": "simonzryd.wsocial.eu"
+        "handle": "handle.invalid"
       },
       "record": {
         "$type": "app.bsky.feed.post",
@@ -619,7 +684,7 @@
       "cid": "bafyreic45rjuevaowndghqm6pzyzz2rxug7lfeq2jqaj6qmqsi2a6xzwtu",
       "author": {
         "did": "did:plc:jaizqvad23fmiexrhvhrc4fh",
-        "handle": "simonzryd.wsocial.eu"
+        "handle": "handle.invalid"
       },
       "record": {
         "$type": "app.bsky.feed.post",
@@ -663,7 +728,7 @@
       "cid": "bafyreiapjj3tbtyxfinggvtwaoxfdlnt36nnzbkhvgl2eml6hw57bgrj4e",
       "author": {
         "did": "did:plc:jaizqvad23fmiexrhvhrc4fh",
-        "handle": "simonzryd.wsocial.eu"
+        "handle": "handle.invalid"
       },
       "record": {
         "$type": "app.bsky.feed.post",
@@ -694,7 +759,7 @@
       "cid": "bafyreia2wlwth3ceni6hiraemp5uw6pgei2mjnj2dlpxdu6snzqgna6inq",
       "author": {
         "did": "did:plc:jaizqvad23fmiexrhvhrc4fh",
-        "handle": "simonzryd.wsocial.eu"
+        "handle": "handle.invalid"
       },
       "record": {
         "$type": "app.bsky.feed.post",
@@ -799,7 +864,7 @@
       "cid": "bafyreibmknjf6ong3rzjtzuuft6yvzvmbwbxflokk2a7vlxxli4ehep6wi",
       "author": {
         "did": "did:plc:jaizqvad23fmiexrhvhrc4fh",
-        "handle": "simonzryd.wsocial.eu"
+        "handle": "handle.invalid"
       },
       "record": {
         "$type": "app.bsky.feed.post",
@@ -843,7 +908,7 @@
       "cid": "bafyreihjpx6dnatlowq2noo2ss36m7iqy7i2d4fis3hltrjkd3j2zf6cbq",
       "author": {
         "did": "did:plc:jaizqvad23fmiexrhvhrc4fh",
-        "handle": "simonzryd.wsocial.eu"
+        "handle": "handle.invalid"
       },
       "record": {
         "$type": "app.bsky.feed.post",
@@ -908,7 +973,7 @@
       "cid": "bafyreiem6rsbvdzt3qp7otnj5cv2gmhud6hwplqjsasi5637fikgh7tn2e",
       "author": {
         "did": "did:plc:jaizqvad23fmiexrhvhrc4fh",
-        "handle": "simonzryd.wsocial.eu"
+        "handle": "handle.invalid"
       },
       "record": {
         "$type": "app.bsky.feed.post",
@@ -973,7 +1038,7 @@
       "cid": "bafyreihz64umerw3eob6tu2cpltjpyhpdi4txduhp26ov6y27cbc25quvu",
       "author": {
         "did": "did:plc:jaizqvad23fmiexrhvhrc4fh",
-        "handle": "simonzryd.wsocial.eu"
+        "handle": "handle.invalid"
       },
       "record": {
         "$type": "app.bsky.feed.post",
@@ -1004,7 +1069,7 @@
       "cid": "bafyreifodu7ecif4qdhsyrkughiuhliuoodm3mqj6nmats6nwum3jwb2we",
       "author": {
         "did": "did:plc:jaizqvad23fmiexrhvhrc4fh",
-        "handle": "simonzryd.wsocial.eu"
+        "handle": "handle.invalid"
       },
       "record": {
         "$type": "app.bsky.feed.post",
@@ -1063,7 +1128,7 @@
       "cid": "bafyreidcvh5rna56p67fxuozulr7a3xiba5cfwb7vr6yl7sciqiyleaeka",
       "author": {
         "did": "did:plc:jaizqvad23fmiexrhvhrc4fh",
-        "handle": "simonzryd.wsocial.eu"
+        "handle": "handle.invalid"
       },
       "record": {
         "$type": "app.bsky.feed.post",
@@ -1095,7 +1160,7 @@
       "cid": "bafyreid5dhvksbnqznzpkpzewecttc5cqzjuzyf6emnoqtnxkwz43yyz2e",
       "author": {
         "did": "did:plc:jaizqvad23fmiexrhvhrc4fh",
-        "handle": "simonzryd.wsocial.eu"
+        "handle": "handle.invalid"
       },
       "record": {
         "$type": "app.bsky.feed.post",
@@ -1142,7 +1207,7 @@
       "cid": "bafyreih7hhti42353a3nynuhi6z556i4zxf2dsqjiutl7iyjhn3bfh3mxi",
       "author": {
         "did": "did:plc:jaizqvad23fmiexrhvhrc4fh",
-        "handle": "simonzryd.wsocial.eu"
+        "handle": "handle.invalid"
       },
       "record": {
         "$type": "app.bsky.feed.post",
@@ -1234,7 +1299,7 @@
       "cid": "bafyreifh2d5j7etefowwq2ck23yf6qlacjoh3ud6zivw2qhx4pfgx4o2ma",
       "author": {
         "did": "did:plc:jaizqvad23fmiexrhvhrc4fh",
-        "handle": "simonzryd.wsocial.eu"
+        "handle": "handle.invalid"
       },
       "record": {
         "$type": "app.bsky.feed.post",
@@ -1251,7 +1316,7 @@
       "cid": "bafyreick3tmlsuh6aazsta4snszwg6k5ebsuzczgn2bxzwdbz6oxaavqoe",
       "author": {
         "did": "did:plc:jaizqvad23fmiexrhvhrc4fh",
-        "handle": "simonzryd.wsocial.eu"
+        "handle": "handle.invalid"
       },
       "record": {
         "$type": "app.bsky.feed.post",
@@ -1302,7 +1367,7 @@
       "cid": "bafyreihpyugzr65qfarpna72wr3rz6nopunhfdv324objfc7uxv4yiqmly",
       "author": {
         "did": "did:plc:jaizqvad23fmiexrhvhrc4fh",
-        "handle": "simonzryd.wsocial.eu"
+        "handle": "handle.invalid"
       },
       "record": {
         "$type": "app.bsky.feed.post",
@@ -1378,6 +1443,8 @@
     "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:jaizqvad23fmiexrhvhrc4fh/bafkreifs32xyolshtnsz6d7ze44wafd7nk3barwf3o6nd35gdriwapahkq": "media/9708bef6f116f4f8bb698eed13121d06e681993baa85f0a2a67379554a3b4c9d.webp",
     "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:jaizqvad23fmiexrhvhrc4fh/bafkreifs32xyolshtnsz6d7ze44wafd7nk3barwf3o6nd35gdriwapahkq": "media/29ce647625636c56801a5ee707a4cd46a583953e651011755e9f686e0968dc43.webp",
     "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:jaizqvad23fmiexrhvhrc4fh/bafkreib3l4yvilns5drhclztqj3yin6ttp7ybad75sbt6suerwopkvfily": "media/08f51ba260460a0c377384239108417405701fbea1b1c899a80b9510545c0039.webp",
-    "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:jaizqvad23fmiexrhvhrc4fh/bafkreib3l4yvilns5drhclztqj3yin6ttp7ybad75sbt6suerwopkvfily": "media/5186fcaf0bad58da24248631effe2eb04b8ea8a1de23b308755b10410ac62b50.webp"
+    "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:jaizqvad23fmiexrhvhrc4fh/bafkreib3l4yvilns5drhclztqj3yin6ttp7ybad75sbt6suerwopkvfily": "media/5186fcaf0bad58da24248631effe2eb04b8ea8a1de23b308755b10410ac62b50.webp",
+    "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:jaizqvad23fmiexrhvhrc4fh/bafkreih4fp36wdjs2apbk54rdgeu4ipn23j4pn4rtaufwi5vdclrcj6hau": "media/0de70b762d269235bbee2236a70dc2022b5170e34f8428cab8d8ac843807d174.webp",
+    "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:jaizqvad23fmiexrhvhrc4fh/bafkreih4fp36wdjs2apbk54rdgeu4ipn23j4pn4rtaufwi5vdclrcj6hau": "media/9398f88a9a1d1716ef15acc13202f72fe8ebc64cd26a3a4672c0117d333aae5b.webp"
   }
 }
